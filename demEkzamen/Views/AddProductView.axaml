@@ -1,0 +1,122 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			 mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+			 x:Class="demEkzamen.Views.AddProductView"
+			 xmlns:vm="using:demEkzamen.ViewModels"
+			 x:DataType="vm:AddProductViewModel">
+
+	<ScrollViewer VerticalScrollBarVisibility="Auto" Width="850">
+		<StackPanel Margin="20" Spacing="10">
+
+			<!-- Заголовок -->
+			<StackPanel Orientation="Horizontal">
+				<TextBlock Text="Создание товара" FontSize="20" FontWeight="Bold" Margin="0,0,460,20"/>
+				<Button Content="Назад" Command="{Binding GoBackCommand}" HorizontalAlignment="Right">
+					<Button.Flyout>
+						<Flyout>
+							<StackPanel>
+								<TextBlock Text="Вы точно хотите выйти? Изменения не сохранятся"/>
+								<StackPanel Orientation="Horizontal">
+									<Button Content="Да" Command="{Binding YesAbsolutBackCommand}"/>
+									<Button Content="Нет" Command="{Binding NoAbsolutBackCommand}"/>
+								</StackPanel>
+							</StackPanel>
+						</Flyout>
+					</Button.Flyout>
+				</Button>
+			</StackPanel>
+
+			<!-- Артикул -->
+			<StackPanel>
+				<TextBlock Text="Артикул товара:"/>
+				<TextBox Text="{Binding NewProduct.Articul}"/>
+			</StackPanel>
+
+			<!-- Наименование товара -->
+			<StackPanel>
+				<TextBlock Text="Наименование товара:"/>
+				<ComboBox ItemsSource="{Binding Types}" SelectedItem="{Binding SelectedType}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Категория -->
+			<StackPanel>
+				<TextBlock Text="Категория:"/>
+				<ComboBox ItemsSource="{Binding Categories}" SelectedItem="{Binding SelectedCategory}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Описание -->
+			<StackPanel>
+				<TextBlock Text="Описание товара:"/>
+				<TextBox Text="{Binding NewProduct.Description}"/>
+			</StackPanel>
+
+			<!-- Производитель -->
+			<StackPanel>
+				<TextBlock Text="Производитель:"/>
+				<ComboBox ItemsSource="{Binding Manufacturers}"	SelectedValue="{Binding SelectedManufacturer}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Поставщик -->
+			<StackPanel>
+				<TextBlock Text="Поставщик:"/>
+				<ComboBox ItemsSource="{Binding Providers}"	SelectedValue="{Binding SelectedProvider}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Цена -->
+			<StackPanel>
+				<TextBlock Text="Цена:"/>
+				<TextBox Text="{Binding NewProduct.Price}"/>
+			</StackPanel>
+
+			<!-- Единица измерения -->
+			<StackPanel>
+				<TextBlock Text="Единица измерения:"/>
+				<TextBox Text="{Binding NewProduct.Unit}"/>
+			</StackPanel>
+
+			<!-- Количество на складе -->
+			<StackPanel>
+				<TextBlock Text="Количество на складе:"/>
+				<TextBox Text="{Binding NewProduct.Count}"/>
+			</StackPanel>
+
+			<!-- Скидка -->
+			<StackPanel>
+				<TextBlock Text="Скидка (%):"/>
+				<TextBox Text="{Binding NewProduct.Sale}"/>
+			</StackPanel>
+
+			<!-- Кнопки -->
+			<TextBlock Text="{Binding Message}" Foreground="Red"/>
+			<Button Content="Сохранить" Command="{Binding SaveCommand}" Width="100"/>
+
+		</StackPanel>
+	</ScrollViewer>
+
+</UserControl>

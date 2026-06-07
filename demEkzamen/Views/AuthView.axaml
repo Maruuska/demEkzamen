@@ -1,0 +1,27 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="demEkzamen.Views.AuthView"
+			 xmlns:vm="using:demEkzamen.ViewModels"
+             x:DataType="vm:AuthViewModel">
+
+	<StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="380" Spacing="10">
+	
+		<Image Source="/Assets/Icon.JPG" Height="60"/>
+		
+		<TextBlock Text="логин"/>
+		<TextBox Text="{Binding Login}"/>
+
+		<TextBlock Text="пароль"/>
+		<TextBox Text="{Binding Password}"/>
+		
+		<Button Content="войти" Command="{Binding EnterCommand}" HorizontalAlignment="Center"/>
+
+		<Button Content="войти гостем" Command="{Binding EnterGuestCommand}" HorizontalAlignment="Center"/>
+		
+		<TextBlock Text="{Binding Message}" Foreground="Red"/>
+		
+	</StackPanel>	
+</UserControl>

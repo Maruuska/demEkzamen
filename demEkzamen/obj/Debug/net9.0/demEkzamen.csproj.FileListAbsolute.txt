@@ -1,0 +1,329 @@
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\demEkzamen.exe
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\demEkzamen.deps.json
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\demEkzamen.runtimeconfig.json
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\demEkzamen.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\demEkzamen.pdb
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Base.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Controls.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.DesignerSupport.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Dialogs.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Markup.Xaml.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Markup.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Metal.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.MicroCom.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.OpenGL.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Vulkan.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Controls.ColorPicker.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Desktop.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Diagnostics.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Fonts.Inter.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.FreeDesktop.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Native.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Remote.Protocol.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Skia.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Themes.Fluent.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Themes.Simple.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Win32.Automation.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.Win32.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Avalonia.X11.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\CommunityToolkit.Mvvm.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\HarfBuzzSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\MicroCom.Runtime.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Npgsql.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\SkiaSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\Tmds.DBus.Protocol.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\av_libglesv2.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\av_libglesv2.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\av_libglesv2.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libAvaloniaNative.dylib
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.AssemblyReference.cache
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\Avalonia\Resources.Inputs.cache
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\Avalonia\resources
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.AssemblyInfoInputs.cache
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.AssemblyInfo.cs
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.CoreCompileInputs.cache
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.Up2Date
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\refint\demEkzamen.dll
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.pdb
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\demEkzamen.genruntimeconfig.cache
+C:\Users\Юзер\Desktop\дз\4 курс\2 семестр\мдк 01.01\demEkzamen\demEkzamen\obj\Debug\net9.0\ref\demEkzamen.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\demEkzamen.exe
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\demEkzamen.deps.json
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\demEkzamen.runtimeconfig.json
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\demEkzamen.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\demEkzamen.pdb
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Base.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Controls.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.DesignerSupport.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Dialogs.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Markup.Xaml.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Markup.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Metal.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.MicroCom.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.OpenGL.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Vulkan.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Controls.ColorPicker.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Desktop.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Diagnostics.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Fonts.Inter.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.FreeDesktop.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Native.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Remote.Protocol.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Skia.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Themes.Fluent.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Themes.Simple.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Win32.Automation.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.Win32.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Avalonia.X11.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\CommunityToolkit.Mvvm.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\HarfBuzzSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Humanizer.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\MicroCom.Runtime.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Npgsql.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\SkiaSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.CodeDom.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\System.Text.Json.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\Tmds.DBus.Protocol.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\av_libglesv2.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\av_libglesv2.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\av_libglesv2.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libAvaloniaNative.dylib
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\bin\Debug\net9.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.AssemblyReference.cache
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\Avalonia\Resources.Inputs.cache
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\Avalonia\resources
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.AssemblyInfoInputs.cache
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.AssemblyInfo.cs
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.CoreCompileInputs.cache
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.csproj.Up2Date
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.dll
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\refint\demEkzamen.dll
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.pdb
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\demEkzamen.genruntimeconfig.cache
+C:\Dunaeva\dem\demekz\demEkzamen\obj\Debug\net9.0\ref\demEkzamen.dll

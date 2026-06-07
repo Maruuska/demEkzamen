@@ -1,0 +1,114 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			 mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+			 x:Class="demEkzamen.Views.UserView"
+			 xmlns:vm="using:demEkzamen.ViewModels"
+			 x:DataType="vm:UserViewModel"
+			 xmlns:convert="using:demEkzamen.Resources">
+
+	<UserControl.Resources>
+		<convert:PhotoConverter x:Key="PhotoConverter"/>
+		<convert:BackgroundConverter x:Key="BackgroundConverter"/>
+	</UserControl.Resources>
+
+	<Grid RowDefinitions="50,90,*">
+
+		<!-- ФИО и кнопка выхода -->
+		<StackPanel Grid.Row="0" HorizontalAlignment="Right" Orientation="Horizontal">
+			<Grid ColumnDefinitions="Auto,Auto">
+				<TextBlock Grid.Column="0"
+						   Text="{Binding Fio}"
+						   VerticalAlignment="Center"
+						   Margin="10,10,5,10"/>
+
+				<Button Grid.Column="1"
+						Content="выход"
+						Command="{Binding ExitCommand}"
+						VerticalAlignment="Center"
+						Margin="5,10,10,10"
+						Background="#2E8B57"/>
+			</Grid>
+		</StackPanel>
+
+		<!-- поиск сортировка фильтрация и кнопка Заказы -->
+		<StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="0,10,0,20" Orientation="Horizontal" IsVisible="{Binding RoleUser}">
+			<TextBox Text="{Binding TextFind}" Watermark="Введите текст для поиска" Margin="0,0,10,0"/>
+
+			<StackPanel Orientation="Vertical" Margin="0,0,10,20">
+				<TextBlock Text="Сортировка по кол-ву на складе"/>
+				<RadioButton Content="По убыванию" Command="{Binding QuantitySort}" CommandParameter="1" IsChecked="true" />
+				<RadioButton Content="По возрастанию" Command="{Binding QuantitySort}" CommandParameter="2"/>
+			</StackPanel>
+
+			<StackPanel Orientation="Vertical" Margin="0,0,10,20">
+				<TextBlock Text="Фильтр по поставщику" Margin="0,0,0,10"/>
+				<ComboBox Width="160" ItemsSource="{Binding ListProviders}" SelectedItem="{Binding SelectedProvider}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<StackPanel Orientation="Vertical">
+				<Button  Content="Заказы" Command="{Binding OrdersCommand}" Margin="30,0,10,0" />
+				<Button  Content="Добавить товар" Command="{Binding AddProductCommand}" IsVisible="{Binding IsAdmin}" Margin="30,10,10,0" />
+			</StackPanel>
+			
+		</StackPanel>
+
+		<!-- лист товаров  -->
+		<ListBox Grid.Row="2" ItemsSource="{Binding ListProducts}"  Width="850">
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+
+					<!-- обработчик клика кнопка на весь элемент -->
+					<Button Background="Transparent"
+							Command="{Binding $parent[UserControl]((vm:UserViewModel)DataContext).EditProduct}"
+							CommandParameter="{Binding}">
+
+						<!-- всплывающее сообщение -->
+						<Button.Flyout>
+							<Flyout>
+								<TextBlock Text="вы не админ! нажмите на экран чтобы скрыть сообщение" />
+							</Flyout>
+						</Button.Flyout>
+
+						<Grid Width="840" ColumnDefinitions="auto,*,auto" Background="{Binding ., Converter={StaticResource BackgroundConverter}}">
+							<!-- фотка-->
+							<Border Grid.Column="0" Width="80" Height="80" Margin="10">
+								<Image Source="{Binding Foto, Converter={StaticResource PhotoConverter}}"/>
+							</Border>
+
+							<!-- остальная инф -->
+							<StackPanel Grid.Column="1" Orientation="Vertical">
+								<StackPanel Orientation="Horizontal">
+									<TextBlock Text="{Binding Category.Name}" FontWeight="Bold"/>
+									<TextBlock Text=" | "/>
+									<TextBlock Text="{Binding Type.Name}" FontWeight="Bold"/>
+								</StackPanel>
+
+								<TextBlock Text="{Binding Description, StringFormat='Описание товара: {0}'}"/>
+								<TextBlock Text="{Binding Manufacturer.Name, StringFormat='Производитель: {0}'}"/>
+								<TextBlock Text="{Binding Provider.Name, StringFormat='Поставщик: {0}'}"/>
+								<TextBlock Text="{Binding Price, StringFormat='Цена: {0}'}"/>
+								<TextBlock Text="{Binding Unit, StringFormat='Единица измерения: {0}'}"/>
+								<TextBlock Text="{Binding Count, StringFormat='Количество на складе: {0}'}"/>
+							</StackPanel>
+
+							<!-- скидка-->
+							<Border Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,0,30,0">
+								<TextBlock Text="{Binding Sale, StringFormat={}{0}%}"/>
+							</Border>
+						</Grid>
+
+					</Button>
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+
+	</Grid>
+</UserControl>

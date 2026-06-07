@@ -1,0 +1,139 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			 mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+			 x:Class="demEkzamen.Views.EditProductView"
+			 xmlns:vm="using:demEkzamen.ViewModels"
+			 x:DataType="vm:EditProductViewModel"
+			 xmlns:convert="using:demEkzamen.Resources">
+
+	<UserControl.Resources>
+		<convert:PhotoConverter x:Key="PhotoConverter"/>
+	</UserControl.Resources>
+
+
+	<ScrollViewer VerticalScrollBarVisibility="Auto" Width="850">
+		<StackPanel Margin="20" Spacing="10">
+
+			<!-- Заголовок -->
+			<StackPanel Orientation="Horizontal">
+				<TextBlock Text="Редактирование товара" FontSize="20" FontWeight="Bold" Margin="0,0,460,20"/>
+				<Button Content="Назад" Command="{Binding GoBackCommand}" HorizontalAlignment="Right"/>
+			</StackPanel>
+
+			<!-- ID (только чтение) -->
+			<StackPanel>
+				<TextBlock Text="ID товара:"/>
+				<TextBox Text="{Binding EditProduct.Id}" IsReadOnly="True"/>
+			</StackPanel>
+
+			<!-- Фото товара -->
+			<StackPanel>
+				<TextBlock Text="Фото товара:"/>
+				<Border Width="200" Height="200" Margin="10">
+					<Image Source="{Binding EditProduct.Foto, Converter={StaticResource PhotoConverter}}"/>
+				</Border>
+				<Button Content="Выбрать изображение" Margin="0,5,0,0" HorizontalAlignment="Center"/>
+			</StackPanel>
+
+			<!-- Наименование товара -->
+			<StackPanel>
+				<TextBlock Text="Наименование товара:"/>
+				<TextBox Text="{Binding EditProduct.Type.Name}"/>
+			</StackPanel>
+
+			<!-- Категория -->
+			<StackPanel>
+				<TextBlock Text="Категория:"/>
+				<ComboBox ItemsSource="{Binding Categories}" SelectedItem="{Binding EditProduct.Category}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Тип товара -->
+			<StackPanel>
+				<TextBlock Text="Описание товара:"/>
+				<TextBox Text="{Binding EditProduct.Description}"/>
+			</StackPanel>
+
+			<!-- Производитель -->
+			<StackPanel>
+				<TextBlock Text="Производитель:"/>
+				<ComboBox ItemsSource="{Binding Manufacturers}"	SelectedValue="{Binding EditProduct.Manufacturer}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Поставщик -->
+			<StackPanel>
+				<TextBlock Text="Поставщик:"/>
+				<ComboBox ItemsSource="{Binding Providers}"	SelectedValue="{Binding EditProduct.Provider}">
+					<ComboBox.ItemTemplate>
+						<DataTemplate>
+							<TextBlock Text="{Binding Name}"/>
+						</DataTemplate>
+					</ComboBox.ItemTemplate>
+				</ComboBox>
+			</StackPanel>
+
+			<!-- Цена -->
+			<StackPanel>
+				<TextBlock Text="Цена:"/>
+				<TextBox Text="{Binding EditProduct.Price}">
+				</TextBox>
+			</StackPanel>
+
+			<!-- Единица измерения -->
+			<StackPanel>
+				<TextBlock Text="Единица измерения:"/>
+				<TextBox Text="{Binding EditProduct.Unit}"/>
+			</StackPanel>
+
+			<!-- Количество на складе -->
+			<StackPanel>
+				<TextBlock Text="Количество на складе:"/>
+				<TextBox Text="{Binding EditProduct.Count}"/>
+			</StackPanel>
+
+			<!-- Скидка -->
+			<StackPanel>
+				<TextBlock Text="Скидка (%):"/>
+				<TextBox Text="{Binding EditProduct.Sale}"/>
+			</StackPanel>
+
+			<TextBlock Text="{Binding Message}" Foreground="Red"/>
+
+			<!-- Кнопки -->
+			<StackPanel Orientation="Horizontal" Spacing="10" Margin="0,20,0,0" HorizontalAlignment="Center">
+				
+				<!-- IsEnabled проверка на наличие в заказе-->
+				<Button Content="Удалить" Command="{Binding DeleteCommand}" IsEnabled="{Binding CanDelete}" Width="100">
+					<Button.Flyout>
+						<Flyout>
+							<StackPanel Orientation="Vertical" HorizontalAlignment="Center">
+								<TextBlock Text="Вы точно хотите удалить товар?"/>
+								<StackPanel Orientation="Horizontal">
+									<Button Content="Да" Command="{Binding YesAbsolutDeleteCommand}"/>
+									<Button Content="Нет" Command="{Binding NoAbsolutDeleteCommand}"/>
+								</StackPanel>
+							</StackPanel>
+						</Flyout>
+					</Button.Flyout>
+				</Button>
+				
+				<Button Content="Сохранить" Command="{Binding SaveCommand}" Width="100"/>
+			</StackPanel>
+
+		</StackPanel>
+	</ScrollViewer>
+
+</UserControl>
